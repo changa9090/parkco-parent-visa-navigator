@@ -1,8 +1,8 @@
 {
   "release_id": "2026.10.21-audit-v2",
   "manifest_version": "2026.10.21-audit-v2",
-  "generated_at": "2026-11-23T07:35:24+10:00",
-  "last_polled_date": "2026-11-23",
+  "generated_at": "2026-11-30T07:35:12+10:00",
+  "last_polled_date": "2026-11-30",
   "verification_stages": [
     "fetchStatus (HTTP transport / insane-search WAF-bypass retrieval)",
     "contentCheckStatus (SharePoint #contentBox / PageSchemaHiddenField / GetPriceList JSON extraction & \\u200b strip)",
@@ -34,11 +34,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "877e5d035f53d93bbe8ada88534efe9c6b3061b17b6581b43c81224d3b344a45",
-      "bytes": 1312204,
+      "sha256": "e105ac4a9871a0720f33653affd0afd57e61d19e6fd3cfcc120b42de3a1788d9",
+      "bytes": 1319640,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "ha_pricing_api",
@@ -61,11 +61,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "0ab169e8525c9030d1815ec12767425367481ccc9d4051bbdd38f7328bf4f00f",
-      "bytes": 247792,
+      "sha256": "9747d61f560c16c1dc9d835c8160906166dcb57a4aedf0978bf5139098ad8e25",
+      "bytes": 248848,
       "method": "dha-json-api-post",
-      "changed_since_last_poll": false,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "changed_since_last_poll": true,
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "ha_subclass_143",
@@ -88,11 +88,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "a33dd4cf69b81fa64bec262475cbcce1f92123c936f3490564540b4d3b21b042",
-      "bytes": 1401000,
+      "sha256": "c49961ddcc1a4d7b38b91710f9f1e0e7599a002cf78188e8392d471983d1885a",
+      "bytes": 1408436,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "ha_subclass_173",
@@ -115,11 +115,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "d3a352b98dbf25c2de2a075b05a4e0697c19916879dd27c7b2873650c1d302c7",
-      "bytes": 1381712,
+      "sha256": "26dff513b3688cce7054e3aa9bf30ee697e1ebd8f4692a35fca750ae8fa6f5ff",
+      "bytes": 1389148,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "ha_subclass_864",
@@ -142,11 +142,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "986e23d0a3617fb2c7d5b92a756e928cf948b7e84147490f4b80f5f2e6010a9c",
-      "bytes": 1392816,
+      "sha256": "2390155c9c06d810a0ce8164b5c5f063adefe4cba4b3721876acd8b65dc020cb",
+      "bytes": 1400443,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "ha_subclass_884",
@@ -169,11 +169,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "642283e89ec98771e4419f350b7ca872ae198d744fb9923514e53a894370484d",
-      "bytes": 1379744,
+      "sha256": "23de174277e8abe1449bf25f4cd0b784e6e1ce1efa03a5ff8c343ba7b5e35219",
+      "bytes": 1387441,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "ha_subclass_103",
@@ -196,11 +196,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "362887d539d8c85ecfcada4f5477e16362adba2729b5ec482cc67f578ae285df",
-      "bytes": 1396365,
+      "sha256": "30ceff20b92cdd7f8916e7a1fb997c4b124a508d4e8eb6903d61d28b349e5848",
+      "bytes": 1403801,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "ha_subclass_804",
@@ -223,11 +223,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "d1dabf1d1b908e792e8eb21340e9753e7942052baade5f3cfa81155434dc2762",
-      "bytes": 1390352,
+      "sha256": "ee69c0c5a5e035a4785a86ee5929e6fd47bdbe7dd2c8033cdb89a609ccc8978d",
+      "bytes": 1397975,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "ha_subclass_870",
@@ -250,11 +250,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "173084f5cfa91dfee0dca35f31380a6c336e5833a11e8fc4f2173ec60678cd65",
-      "bytes": 1389320,
+      "sha256": "0f54c9a642ad2d7fcd3bb349f882e4dcad8c102060d40c9695504634088adb3c",
+      "bytes": 1396756,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "ha_bof_test",
@@ -277,11 +277,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "bc1b81adf525b8fe4d4593a26e467daaab0d8dd7c502e081843dd7ffa174ea9c",
-      "bytes": 1316671,
+      "sha256": "1ac4108e09985dda9584cf3633eeb182d4f12806df911fba4163687251c7203c",
+      "bytes": 1324114,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "ha_planning_levels",
@@ -304,11 +304,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "8f7f11cce2a5b2efa6c3ab6e433ebe93ff6819ae88251da5a0177036fe4c853b",
-      "bytes": 1330521,
+      "sha256": "39d8cdfecc4de70f7ad94c317f5e6abd2f873fb33783abba6a292edced745778",
+      "bytes": 1337964,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "leg_lin_26_042",
@@ -331,11 +331,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "8cf06cb657304d8da123349e265728da3b48799e8e6f1c824873d98d0b187df2",
-      "bytes": 81973,
+      "sha256": "59311c2e7f562a31a1e8fe06a6434127197e2aa8f9fac53faac507e02a651fa1",
+      "bytes": 79000,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "sa_aos_policy",
@@ -358,11 +358,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "1ccdb42833f98d2559bd4c69bc35f9f0eb74054783f187cfb664d8621273bf44",
-      "bytes": 198060,
+      "sha256": "eee531883ea97f181c125a9ebd6f8859f391fc9932d2b60aea69e2f3184c0aea",
+      "bytes": 198073,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "sa_medicare_rhca",
@@ -385,11 +385,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "096971dc100b9d27a5b23469724567982d5620259c02a5a799482323289412c1",
+      "sha256": "9cdb24134b7b00f9c271aa4208bd050c0c1a1349eba361f5529108abd347f613",
       "bytes": 186381,
       "method": "https-direct-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     },
     {
       "id": "dss_guide_aos",
@@ -412,11 +412,11 @@
       "ruleMatchStatus": "matched",
       "reviewStatus": "approved",
       "http_code": 200,
-      "sha256": "115f4e438538e32004f6a111ed4af41d178a0d5e2eb060a67fda794d0359fc4b",
-      "bytes": 32335,
+      "sha256": "eb8cdd2a7c3967e2d71a0a8a2d6f8fa925dad838f8c8e5d2941a237392693987",
+      "bytes": 32334,
       "method": "insane-search-live",
       "changed_since_last_poll": true,
-      "checked_at": "2026-11-23T07:35:24+10:00"
+      "checked_at": "2026-11-30T07:35:12+10:00"
     }
   ],
   "internal_policy_references": [
